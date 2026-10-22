@@ -21,7 +21,9 @@ You can click the Preview link to take a look at your changes.
 
 > ⚠️ I am NOT a verified Android developer, and due to recent changes, please, check [tutorial to install apps without Google verification (effective since Jan 2027)](https://android-developers.googleblog.com/2026/03/android-developer-verification.html), if you want to play my games on Google version of Android (AOSP-based firmware does not have this requirement)
 
+### Godot games
+
 - SCP: Continued Path (3D story/walking simulator game, 2025-2026) (my current magnum opus)
-- Hikkan (3D story game, 2026)
+- Hikkan (3D story game, 2026) (currently unavailable - is currently being remastered)
 - Sculpture Wanderer (3D walking simulator/art game, 2026)
 - Red Riding Hood embeddable minigame (2D game, 2026)
