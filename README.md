@@ -27,3 +27,4 @@ You can click the Preview link to take a look at your changes.
 - Hikkan (3D story game, 2026) (currently unavailable - is currently being remastered)
 - Sculpture Wanderer (3D walking simulator/art game, 2026)
 - Red Riding Hood embeddable minigame (2D game, 2026)
+- Creator's Grove (3D cozy art game, 2026)
