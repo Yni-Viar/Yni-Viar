@@ -28,3 +28,4 @@ You can click the Preview link to take a look at your changes.
 - Sculpture Wanderer (3D walking simulator/art game, 2026)
 - Red Riding Hood embeddable minigame (2D game, 2026)
 - Creator's Grove (3D cozy art game, 2026)
+- Every deer's grove (3D multiplayer cozy art game, 2026)
