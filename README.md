@@ -25,8 +25,8 @@ You can click the Preview link to take a look at your changes.
 
 ### Godot games
 #### Current games (games, that receive new content, engine updates and bugfixes)
-- SCP: Continued Path (3D story/walking simulator game, 2025-2026)
-- every deer's grove (3D multiplayer cozy art game, 2026)
+- SCP: Continued Path (3D story/walking simulator game, 2025-2027)
+- every deer's grove (3D multiplayer cozy art game, 2026-2027)
 #### Maintenance-only games (games, that receive only engine updates and bugfixes)
 - Creator's Grove (3D cozy art game, 2026)
 - Red Riding Hood embeddable minigame (2D game, 2026)
